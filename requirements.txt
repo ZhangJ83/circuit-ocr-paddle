@@ -1,0 +1,7 @@
+torch>=2.6
+transformers==5.13.1
+pillow
+safetensors
+numpy
+scipy
+opencv-python-headless==4.11.0.86

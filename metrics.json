@@ -1,0 +1,602 @@
+{
+  "version": "1218-0333",
+  "stopped_at": "2026-12-18T03:33:35.176+08:00",
+  "parameters": 914272666,
+  "checkpoint_sha256": "bca90b4f331e2bbcef427445a19cdf16da28441c40f2a0e47b86d0ea78ca5b10",
+  "manual_review_required": true,
+  "results": {
+    "validation": {
+      "pages": 20,
+      "direct": {
+        "valid": 6,
+        "exact": 0,
+        "macro_f1": {
+          "pins": 0.1026006088924022,
+          "pairs": 0.01596162363489096,
+          "networks": 0.01
+        },
+        "except_kind": 0,
+        "wiring_only": 0
+      },
+      "tiled": {
+        "exact": 0,
+        "components": {
+          "correct": 163,
+          "predicted": 396,
+          "reference": 378,
+          "f1": 0.42118863049095606,
+          "false_references": 131,
+          "missed_references": 113
+        },
+        "connected_pairs": {
+          "matched": 179,
+          "predicted": 1697,
+          "expected": 6806
+        },
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins": {
+          "matched": 625,
+          "predicted": 1020,
+          "expected": 1847
+        },
+        "pins_with_location": 250
+      },
+      "constrained": {
+        "pages": 20,
+        "valid": 19,
+        "exact": 0,
+        "macro_f1": {
+          "pins": 0.2550440272680758,
+          "pairs": 0.02925832162587354,
+          "networks": 0.027307692307692307
+        }
+      }
+    },
+    "web": {
+      "pages": 2,
+      "direct": {
+        "valid": 0,
+        "exact": 0,
+        "macro_f1": {
+          "pins": 0.0,
+          "pairs": 0.0,
+          "networks": 0.0
+        },
+        "except_kind": 0,
+        "wiring_only": 0
+      },
+      "tiled": {
+        "exact": 0,
+        "components": {
+          "correct": 7,
+          "predicted": 27,
+          "reference": 35,
+          "f1": 0.22580645161290322,
+          "false_references": 7,
+          "missed_references": 15
+        },
+        "connected_pairs": {
+          "matched": 14,
+          "predicted": 75,
+          "expected": 180
+        },
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins": {
+          "matched": 53,
+          "predicted": 67,
+          "expected": 94
+        }
+      },
+      "constrained": {
+        "pages": 2,
+        "valid": 2,
+        "exact": 0,
+        "macro_f1": {
+          "pins": 0.1703331238214959,
+          "pairs": 0.0,
+          "networks": 0.0
+        }
+      },
+      "passives": {
+        "passives_present": 12,
+        "passives_expected": 19,
+        "passive_shorts": 3
+      }
+    }
+  },
+  "generation_review": {
+    "continuous": {
+      "web": {
+        "pages": 2,
+        "flagged": 0,
+        "unfinished": 0,
+        "periodic": 0,
+        "duplicate_networks": 0
+      },
+      "validation": {
+        "pages": 20,
+        "flagged": 14,
+        "unfinished": 12,
+        "periodic": 1,
+        "duplicate_networks": 5
+      }
+    },
+    "unique-cli": {
+      "web": {
+        "pages": 2,
+        "flagged": 0,
+        "unfinished": 0,
+        "periodic": 0,
+        "duplicate_networks": 0
+      },
+      "validation": {
+        "pages": 20,
+        "flagged": 9,
+        "unfinished": 1,
+        "periodic": 1,
+        "duplicate_networks": 15
+      }
+    }
+  },
+  "pin_inventory": {
+    "1–2": {
+      "parts": 288,
+      "pins": 561,
+      "ref_missing": 155,
+      "pin_missing": 2,
+      "position_error": 238,
+      "correct": 166,
+      "recognized_ref": 208
+    },
+    "3–4": {
+      "parts": 26,
+      "pins": 86,
+      "ref_missing": 32,
+      "pin_missing": 7,
+      "position_error": 21,
+      "correct": 26,
+      "recognized_ref": 16
+    },
+    "5–12": {
+      "parts": 46,
+      "pins": 356,
+      "ref_missing": 143,
+      "pin_missing": 73,
+      "position_error": 83,
+      "correct": 57,
+      "recognized_ref": 28
+    },
+    "13–24": {
+      "parts": 4,
+      "pins": 74,
+      "ref_missing": 16,
+      "pin_missing": 46,
+      "position_error": 12,
+      "correct": 0,
+      "recognized_ref": 3
+    },
+    "25–48": {
+      "parts": 6,
+      "pins": 225,
+      "ref_missing": 157,
+      "pin_missing": 55,
+      "position_error": 12,
+      "correct": 1,
+      "recognized_ref": 2
+    },
+    "49+": {
+      "parts": 8,
+      "pins": 545,
+      "ref_missing": 0,
+      "pin_missing": 536,
+      "position_error": 9,
+      "correct": 0,
+      "recognized_ref": 8
+    }
+  },
+  "local_connections": {
+    "pair": {
+      "count": 144,
+      "correct": 95,
+      "confusion": {
+        "tp": 58,
+        "fp": 35,
+        "tn": 37,
+        "fn": 14
+      },
+      "f1": 0.703030303030303,
+      "ece_10": 0.12511063381276066,
+      "brier": 0.22019802818694945,
+      "both": 28,
+      "swap_accuracy_delta": 0.14814814814814814
+    },
+    "fine_pair": {
+      "count": 144,
+      "correct": 122,
+      "confusion": {
+        "tp": 62,
+        "tn": 60,
+        "fp": 12,
+        "fn": 10
+      },
+      "f1": 0.8493150684931506,
+      "ece_10": 0.03451585842433109,
+      "brier": 0.10653075899941197,
+      "both": 51,
+      "swap_accuracy_delta": 0.3472222222222222
+    }
+  },
+  "given_pins_axis_probe": {
+    "count": 144,
+    "correct": 95,
+    "accuracy": 0.6597222222222222,
+    "confusion": {
+      "fn": 49,
+      "tn": 72,
+      "tp": 23
+    },
+    "f1": 0.4842105263157895,
+    "brier": 0.3480864693644862,
+    "p_correct": 0.6120883981800742,
+    "swap_accuracy_delta": 0.15509259259259256
+  },
+  "directional_closing": {
+    "local": {
+      "count": 144,
+      "correct": 105,
+      "accuracy": 0.7291666666666666,
+      "confusion": {
+        "fn": 39,
+        "tn": 72,
+        "tp": 33
+      },
+      "f1": 0.6285714285714286,
+      "brier": 0.3037779789332915,
+      "p_correct": 0.6477183078189468
+    },
+    "parallel": {
+      "evaluated": 241,
+      "missed_line": 143,
+      "separated": 98
+    },
+    "development": {
+      "pages": 20,
+      "exact": 0,
+      "pairs_matched": 237,
+      "pairs_predicted": 1885,
+      "pairs_expected": 6806
+    }
+  },
+  "internal_projects": {
+    "projects": 4,
+    "excluded_since": "jointd",
+    "evaluations": {
+      "pair": {
+        "original_and_cut": {
+          "n": 43,
+          "both": 29
+        },
+        "original_target_other": {
+          "n": 31,
+          "all_three": 12,
+          "false_breaks": 8,
+          "intact": 21
+        }
+      },
+      "fine_pair": {
+        "original_and_cut": {
+          "n": 43,
+          "both": 30
+        },
+        "original_target_other": {
+          "n": 31,
+          "all_three": 12,
+          "false_breaks": 6,
+          "intact": 18
+        }
+      }
+    }
+  },
+  "development_cuts": {
+    "pair": {
+      "n": 143,
+      "both": 102,
+      "triples": 123,
+      "all_three": 52,
+      "intact": 101,
+      "false_breaks": 38
+    },
+    "fine_pair": {
+      "n": 143,
+      "both": 102,
+      "triples": 123,
+      "all_three": 78,
+      "intact": 93,
+      "false_breaks": 13
+    }
+  },
+  "color_kicad_pin_review": {
+    "validation": {
+      "pages": 20,
+      "reported_pages": 5,
+      "correct_pages": 4,
+      "reference": 1847,
+      "attempted": 936,
+      "output": 419,
+      "correct": 353,
+      "many": 844,
+      "correct_many": 353,
+      "base": 250,
+      "new_correct": 352,
+      "conflicts": 126
+    },
+    "web": {
+      "pages": 2,
+      "reported_pages": 0,
+      "correct_pages": 0,
+      "reference": 94,
+      "attempted": 2,
+      "output": 0,
+      "correct": 0,
+      "many": 0,
+      "correct_many": 0,
+      "base": 30,
+      "new_correct": 0,
+      "conflicts": 0
+    }
+  },
+  "conflict_review": {
+    "validation": {
+      "requests": 936,
+      "duplicate_candidates": 126,
+      "duplicate_keys": 52,
+      "added": 50,
+      "output": 469,
+      "correct": 393,
+      "correct_many": 393,
+      "correct_additions": 40
+    },
+    "web": {
+      "requests": 2,
+      "duplicate_candidates": 0,
+      "duplicate_keys": 0,
+      "added": 0,
+      "output": 0
+    }
+  },
+  "experimental_assembly": {
+    "validation": {
+      "resolved": {
+        "pages": 20,
+        "valid": 20,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 1028,
+        "pins_predicted": 1433,
+        "pairs_matched": 225,
+        "pairs_predicted": 1177,
+        "pin_identity_and_location": 665,
+        "pin_location_only": 848,
+        "detector_pins": 4853,
+        "detector_matched": 1487,
+        "power_matched": 58,
+        "power_expected": 167,
+        "power_predicted": 128,
+        "net_label_matched": 49,
+        "net_label_expected": 711,
+        "net_label_predicted": 432,
+        "pairs_expected": 6806,
+        "pins_expected": 1847,
+        "false_connections": 952,
+        "merges": 0,
+        "pair_f1": 0.05636978579481398
+      },
+      "split_axes": {
+        "pages": 20,
+        "valid": 20,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 1028,
+        "pins_predicted": 1433,
+        "pairs_matched": 97,
+        "pairs_predicted": 471,
+        "pin_identity_and_location": 665,
+        "pin_location_only": 848,
+        "detector_pins": 4853,
+        "detector_matched": 1487,
+        "power_matched": 58,
+        "power_expected": 167,
+        "power_predicted": 128,
+        "net_label_matched": 49,
+        "net_label_expected": 711,
+        "net_label_predicted": 432,
+        "pairs_expected": 6806,
+        "pins_expected": 1847,
+        "false_connections": 374,
+        "merges": 0,
+        "pair_f1": 0.026659337639137005
+      },
+      "paired": {
+        "pages": 20,
+        "valid": 20,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 1028,
+        "pins_predicted": 1433,
+        "pairs_matched": 104,
+        "pairs_predicted": 499,
+        "pin_identity_and_location": 665,
+        "pin_location_only": 848,
+        "detector_pins": 4853,
+        "detector_matched": 1487,
+        "power_matched": 58,
+        "power_expected": 167,
+        "power_predicted": 128,
+        "net_label_matched": 49,
+        "net_label_expected": 711,
+        "net_label_predicted": 432,
+        "pairs_expected": 6806,
+        "pins_expected": 1847,
+        "false_connections": 395,
+        "merges": 22,
+        "confident": 36,
+        "confident_true": 8,
+        "added_correct": 7,
+        "added_errors": 21,
+        "removed": 0,
+        "pair_f1": 0.028473648186173855
+      }
+    },
+    "web": {
+      "resolved": {
+        "pages": 2,
+        "valid": 2,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 53,
+        "pins_predicted": 67,
+        "pairs_matched": 11,
+        "pairs_predicted": 72,
+        "pairs_expected": 180,
+        "pins_expected": 94,
+        "false_connections": 61,
+        "merges": 0,
+        "pair_f1": 0.0873015873015873
+      },
+      "split_axes": {
+        "pages": 2,
+        "valid": 2,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 53,
+        "pins_predicted": 67,
+        "pairs_matched": 2,
+        "pairs_predicted": 21,
+        "pairs_expected": 180,
+        "pins_expected": 94,
+        "false_connections": 19,
+        "merges": 0,
+        "pair_f1": 0.01990049751243781
+      },
+      "paired": {
+        "pages": 2,
+        "valid": 2,
+        "strict": 0,
+        "except_kind": 0,
+        "wiring_only": 0,
+        "pins_matched": 53,
+        "pins_predicted": 67,
+        "pairs_matched": 2,
+        "pairs_predicted": 21,
+        "pairs_expected": 180,
+        "pins_expected": 94,
+        "false_connections": 19,
+        "merges": 0,
+        "confident": 0,
+        "confident_true": 0,
+        "added_correct": 0,
+        "added_errors": 0,
+        "removed": 0,
+        "pair_f1": 0.01990049751243781
+      }
+    }
+  },
+  "grayscale_pin_review": {
+    "validation": {
+      "pages": 20,
+      "reference": 1847,
+      "dense": 844,
+      "predicted": 765,
+      "correct": 701,
+      "correct_dense": 573,
+      "conflicts": 37
+    },
+    "web": {
+      "pages": 2,
+      "reference": 94,
+      "dense": 0,
+      "predicted": 10,
+      "correct": 10,
+      "correct_dense": 0,
+      "conflicts": 0
+    }
+  },
+  "sealed_test_pages_evaluated": 0,
+  "checkpoint_comparison": {
+    "1218-0250": {
+      "checkpoint": "f99256c0fb7d8b8997efd63624eb08238b4a84463f7fb272cf0f262ed20d1c43",
+      "parent": "66d4461117c5e33822a80297b2d389bd9bc2c73b11e2c047b7d361b52ddf70b9",
+      "exact": 0,
+      "web_exact": 0,
+      "valid": 4,
+      "constrained": 15,
+      "periodic": 3,
+      "pin": 0.12839968917127578,
+      "crossing": 0.1512981199641898,
+      "junction": 0.43398211467648606,
+      "pairs_given": 2302,
+      "pairs_given_predicted": 2451,
+      "separated": 102,
+      "bridged": 0,
+      "shorts": 3,
+      "passives": 18,
+      "median": 7.0710678118654755,
+      "pointer": 0.3057324840764331,
+      "pair": 0.8413793103448276,
+      "swap": 0.32407407407407407,
+      "ece": 0.046761299833532416,
+      "false_breaks": 15,
+      "intact": 86,
+      "break_rate": 0.1744186046511628,
+      "pins": 656,
+      "connected": 390,
+      "predicted": 1316,
+      "pair_f1": 0.09603545924649101,
+      "fused_exact": 0,
+      "base_pairs": 246,
+      "web_pairs": 19,
+      "components": 0.34850455136540964
+    },
+    "1218-0333": {
+      "checkpoint": "bca90b4f331e2bbcef427445a19cdf16da28441c40f2a0e47b86d0ea78ca5b10",
+      "parent": "f99256c0fb7d8b8997efd63624eb08238b4a84463f7fb272cf0f262ed20d1c43",
+      "exact": 0,
+      "web_exact": 0,
+      "valid": 6,
+      "constrained": 19,
+      "periodic": 2,
+      "pin": 0.14016642583088346,
+      "crossing": 0.29814814814814816,
+      "junction": 0.6422167889160554,
+      "pairs_given": 2287,
+      "pairs_given_predicted": 2419,
+      "separated": 98,
+      "bridged": 0,
+      "shorts": 3,
+      "passives": 12,
+      "median": 47.00531854708632,
+      "pointer": 0.21323529411764705,
+      "pair": 0.8493150684931506,
+      "swap": 0.3472222222222222,
+      "ece": 0.03451585842433109,
+      "false_breaks": 13,
+      "intact": 93,
+      "break_rate": 0.13978494623655913,
+      "pins": 665,
+      "connected": 225,
+      "predicted": 1177,
+      "pair_f1": 0.05636978579481398,
+      "fused_exact": 0,
+      "base_pairs": 179,
+      "web_pairs": 14,
+      "components": 0.42118863049095606
+    }
+  }
+}

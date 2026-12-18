@@ -66,3 +66,13 @@ PaddleOCR-VL-LoRA-circuit-ocr/
 !output/fig_ablation_summary.png
 !output/fig_model_comparison.png
 circuit-ocr-dataset/.gitignore
+
+# CircuitRead inference
+__pycache__/
+*.py[cod]
+*.safetensors
+*.pt
+.env
+.venv/
+review/
+result.json
